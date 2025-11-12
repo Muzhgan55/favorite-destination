@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Favorite Destination</title>
+
+    <style>
+      body {
+        background-color: #f4ede4;
+        color: #2b2b2b;
+        font-family: "Segoe UI", sans-serif;
+        transition: background-color 0.4s, color 0.4s;
+      }
+
+      h1,
+      h2 {
+        text-align: center;
+      }
+
+      .dark-theme {
+        margin: 30px 0;
+        text-align: center;
+      }
+
+      .dark-theme button {
+        background-color: #00796b;
+        color: white;
+        border: none;
+        border-radius: 20px;
+        font-size: 16px;
+        padding: 10px 25px;
+        transition: all 0.3s ease-in-out;
+        cursor: pointer;
+      }
+
+      .dark-theme button:hover {
+        background-color: #004d40;
+      }
+
+      .container {
+        max-width: 700px;
+        background-color: #ffcc80;
+        margin: 40px auto;
+        padding: 30px;
+        border-radius: 20px;
+        transition: background-color 0.4s;
+      }
+
+      .intro-image {
+        width: 100%;
+        height: 300px;
+        border-radius: 20px;
+        margin-bottom: 25px;
+        transition: all 0.2s ease-in-out;
+      }
+
+      .intro-image:hover {
+        transform: scale(1.2);
+        filter: 80%;
+      }
+
+      .image-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+      }
+
+      .image-grid img {
+        width: 100%;
+        height: 200px;
+        border-radius: 15px;
+        transition: all 115ms ease-in-out;
+      }
+
+      .image-grid img:hover {
+        transform: scale(1.05);
+        filter: (90%);
+      }
+
+      p {
+        line-height: 1.6;
+        font-size: 18px;
+      }
+
+      a {
+        color: #00796b;
+        text-decoration: none;
+        font-weight: bold;
+      }
+
+      a:hover {
+        color: #004d40;
+        text-decoration: underline;
+      }
+
+      button {
+        display: block;
+        margin: 30px auto;
+        padding: 12px 50px;
+        background-color: #00796b;
+        color: white;
+        border: none;
+        border-radius: 25px;
+        font-size: 16px;
+        transition: all 0.3s ease-in-out;
+        cursor: pointer;
+      }
+
+      button:hover {
+        background-color: #004d40;
+      }
+
+      footer {
+        text-align: center;
+        padding: 20px;
+        font-size: 18px;
+      }
+
+      .dark {
+        background-color: #121212;
+        color: #f5f5f5;
+      }
+
+      .dark .container {
+        background-color: #1e1e1e;
+      }
+
+      .dark a {
+        color: #4da3ff;
+      }
+
+      .dark a:hover {
+        color: #88c9ff;
+      }
+
+      .dark button,
+      .dark .dark-theme button {
+        background-color: #333;
+        color: white;
+      }
+
+      .dark button:hover,
+      .dark .dark-theme button:hover {
+        background-color: #555;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="dark-theme">
+      <button class="dark-button">Change Theme</button>
+    </div>
+
+    <div class="container">
+      <h1>Sightseeing - My Favorite Activity</h1>
+      <h2>The Ancient City of Egypt</h2>
+
+      <img
+        src="https://i.natgeofe.com/k/109a4e08-5ebc-48a5-99ab-3fbfc1bbd611/Giza_Egypt_KIDS_0123_16x9.jpg"
+        class="intro-image"
+        alt="Giza Pyramids"
+      />
+
+      <div class="image-grid">
+        <img
+          src="https://media.istockphoto.com/id/1397759783/photo/pyramid-complex-in-aswan-city-by-the-nile-aerial-view-egypt.jpg?s=612x612&w=0&k=20&c=SCBKJWVl-Hfl_ZBlTLGT71Pfu-mu3F5kVCRZ2HSDclo="
+          alt="Picture one"
+        />
+        <img
+          src="https://media.istockphoto.com/id/1355995823/photo/luxor-temple-famous-landmark-of-egypt-first-pylon-view.jpg?s=612x612&w=0&k=20&c=pD6Zthl0Qibex5g4-uFgHHoqDQWy3vduDj-sI3Amtss="
+          alt="Picture two"
+        />
+        <img
+          src="https://www.planetware.com/wpimages/2020/02/egypt-in-pictures-beautiful-places-to-photograph-abu-simbel-temples.jpg"
+          alt="Picture 3"
+        />
+        <img
+          src="https://www.planetware.com/wpimages/2020/02/egypt-in-pictures-beautiful-places-to-photograph-valley-of-the-kings.jpg"
+          alt="Picture 4"
+        />
+      </div>
+
+      <p>
+        Egypt, officially the Arab Republic of Egypt, is a country spanning the
+        northeast corner of Africa and southwest corner of Asia via the Sinai
+        Peninsula. It is bordered by the Mediterranean Sea to the north,
+        Palestine (Gaza Strip) and Israel to the northeast, the Red Sea to the
+        east, Sudan to the south, and Libya to the west. Cairo is the capital
+        and largest city, while Alexandria is the second-largest city and an
+        important hub of industry and tourism.
+        <a href="https://en.wikipedia.org/wiki/Egypt" target="_blank"
+          >Learn more on Wikipedia</a
+        >
+      </p>
+    </div>
+
+    <button class="book-button">Book Ticket</button>
+
+    <footer>Coded with 💙 by Muzhgan Rahimi</footer>
+
+    <script>
+      function changeTheme() {
+        document.body.classList.toggle("dark");
+      }
+
+      let themeButton = document.querySelector(".dark-button");
+      themeButton.addEventListener("click", changeTheme);
+
+      let bookBtn = document.querySelector(".book-button");
+      bookBtn.addEventListener("click", function () {
+        let name = prompt("Please enter your name:");
+        if (!name) return alert("You must enter your name to continue.");
+        let email = prompt("Please enter your email address:");
+        if (!email)
+          return alert("You must enter your email address to continue.");
+        alert(`Thank you, ${name}! 🎉\nWe’ll be in touch via ${email} soon.`);
+      });
+    </script>
+  </body>
+</html>
